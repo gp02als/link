@@ -1,0 +1,19 @@
+[tabName]
+개발
+AI
+
+[urlData]
+검색 및 문서
+GitHub	https://github.com	코드 저장소 및 GitHub Pages 호스팅
+MDN Web Docs	https://developer.mozilla.org	웹 기술 공식 문서
+
+
+유용한 도구
+Stack Overflow	https://stackoverflow.com
+
+
+
+
+AI 서비스
+ChatGPT	https://chatgpt.com	대화형 AI
+Gemini	https://gemini.google.com	구글 AI
